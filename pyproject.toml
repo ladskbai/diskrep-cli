@@ -1,0 +1,13 @@
+[project]
+name = "diskrep-cli"
+version = "0.1.0"
+description = "Report disk usage by immediate child directory."
+authors = [{ name = "Hannah Foster" }]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+diskrep = "diskrep.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -39,3 +39,8 @@ class CliTests(unittest.TestCase):
         with self.assertRaises(SystemExit) as caught:
             main(['.', '--top', '0'])
         self.assertEqual(caught.exception.code, 2)
+
+    def test_min_mb_guard(self):
+        with self.assertRaises(SystemExit) as caught:
+            main(['.', '--min-mb', '-1'])
+        self.assertEqual(caught.exception.code, 2)
